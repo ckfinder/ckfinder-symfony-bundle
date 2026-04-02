@@ -21,9 +21,9 @@ class CustomAuthentication implements AuthenticationInterface
 {
 
     /**
-     * @var ContainerInterface
+     * @var ContainerInterface|null
      */
-    protected ContainerInterface $container;
+    protected ?ContainerInterface $container;
 
 
     protected bool $authenticated = false;
@@ -49,7 +49,7 @@ class CustomAuthentication implements AuthenticationInterface
      *
      * @param ContainerInterface|null $container A ContainerInterface instance or null
      */
-    public function setContainer(ContainerInterface $container = null): void
+    public function setContainer(?ContainerInterface $container = null): void
     {
         // stub
         $this->container = $container;

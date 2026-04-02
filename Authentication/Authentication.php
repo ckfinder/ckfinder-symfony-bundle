@@ -19,9 +19,9 @@ use Symfony\Component\DependencyInjection\ContainerInterface;
 class Authentication implements AuthenticationInterface
 {
     /**
-     * @var ContainerInterface
+     * @var ContainerInterface|null
      */
-    protected ContainerInterface $container;
+    protected ?ContainerInterface $container;
 
     /**
      * {@inheritdoc}
@@ -36,7 +36,7 @@ class Authentication implements AuthenticationInterface
      *
      * @param ContainerInterface|null $container A ContainerInterface instance or null
      */
-    public function setContainer(ContainerInterface $container = null): void
+    public function setContainer(?ContainerInterface $container = null): void
     {
         $this->container = $container;
     }
